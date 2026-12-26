@@ -28,9 +28,6 @@ I'm an MCA graduate (2025, Osmania University) building my career in software de
 
 ## 💻 Projects
 
-### Hospital Management System
-A Java-based application to manage hospital-related information and operations, built with JDBC, Servlets, and MySQL.
-
 ### Disease Diagnosis Chatbot
 An AI-powered chatbot that provides preliminary disease-related information based on user symptoms, using Python, NLP, TensorFlow, and Flask.
 
