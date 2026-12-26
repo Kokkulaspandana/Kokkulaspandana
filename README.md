@@ -1,48 +1,55 @@
-# Hi 👋, I'm Spandana kokkula
+# Hi 👋, I'm Spandana Kokkula
 
-### Java Full Stack Developer | Fresher
+### Aspiring Java Full Stack Developer | MCA Graduate | Hyderabad
 
-I'm a passionate Java Full Stack Developer fresher skilled in java, Spring Boot,React, and MySQL. I love solving complex backend challenges while creating smooth front-end experiences.
+I'm an MCA graduate (2025, Osmania University) building my career in software development. I'm currently strengthening my practical coding skills in Java and full-stack development through hands-on projects and daily learning.
+
 ---
 
 ## 🚀 Skills
 
-- Java
-- Spring Boot
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- MySQL
-- Git & GitHub
+- **Languages:** Java, SQL, HTML5, CSS3, JavaScript
+- **Backend:** JDBC, Servlets, Spring Boot (basics), REST APIs
+- **Frontend:** React.js, Bootstrap
+- **Database:** MySQL, PostgreSQL (basics)
+- **Tools:** Git & GitHub
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Java
-- REST APIs
-- Full Stack Projects
-- Data Structures & Algorithms
+- Core Java (in depth, with practical coding)
+- Spring Boot and REST APIs
+- React.js
+- SQL and database concepts
+- Logical reasoning and interview preparation
 
 ---
 
 ## 💻 Projects
 
-### Disease Diagnosis Chatbot
-An AI-powered chatbot that predicts possible diseases based on user symptoms using Natural Language Processing and machine learning models, with a user-friendly React.js frontend.
+### Hospital Management System
+A Java-based application to manage hospital-related information and operations, built with JDBC, Servlets, and MySQL.
 
-### Server Security in Cloud computing using Blockchain
-A secure cloud server architecture using blockchain-based authentication with decentralized security to ensure data integrity, REST APIs, MySQL database, and deployed on AWS.
+### Disease Diagnosis Chatbot
+An AI-powered chatbot that provides preliminary disease-related information based on user symptoms, using Python, NLP, TensorFlow, and Flask.
+
+### Vehicle Tracking / Fleet Intelligence
+A React and Leaflet application for vehicle route tracking and Hyderabad route visualisation.
+
+### Portfolio Website
+My personal portfolio showcasing my skills and projects: https://kokkulaspandana.github.io/Portfolio/
 
 ---
 
 ## 📫 Connect With Me
-- Linkedin: https://www.linkedin.com/in/spandana-kokkula-084a57281
-- GitHub: https://github.com/Kokkulaspandana/Kokkulaspandana
+
+- LinkedIn: https://www.linkedin.com/in/spandana-kokkula-084a57281
+- GitHub: https://github.com/Kokkulaspandana
+- Portfolio: https://kokkulaspandana.github.io/Portfolio/
 
 ---
 
 ## ✨ Career Objective
 
-Seeking an opportunity as a Java Full Stack Developer to apply my skills, gain real-world experience, and contribute to organizational growth.
+To build a stable career as a Java Full Stack Developer, gain real-world experience, and keep improving through practical work and continuous learning.
